@@ -4,10 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Natural+Language+Data+Analyst;Ask+Questions+About+Your+Data;AI-Powered+Analytics+Platform;Python+%7C+Machine+Learning+%7C+Data+Science" />
 
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=mawiya-47&theme=algolia&no-frame=true&margin-w=10&margin-h=10"/>
-
 </div>
 
 ---
