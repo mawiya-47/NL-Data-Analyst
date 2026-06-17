@@ -1,145 +1,227 @@
-# 🔍 Natural Language Data Analyst
+# 🚀 NL-Data-Analyst
 
-Plain English mein sawal karo — AI SQL generate karega, insights dega, aur charts banayega.
+<div align="center">
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Natural+Language+Data+Analyst;Ask+Questions+About+Your+Data;AI-Powered+Analytics+Platform;Python+%7C+Machine+Learning+%7C+Data+Science" />
 
-## 🚀 Setup & Run (Step by Step)
+<br>
 
-### Step 1 — Project download karo
-```bash
-git clone https://github.com/YOUR_USERNAME/nl-data-analyst.git
-cd nl-data-analyst
-```
+<img src="https://github-profile-trophy.vercel.app/?username=mawiya-47&theme=algolia&no-frame=true&margin-w=10&margin-h=10"/>
+
+</div>
 
 ---
 
-### Step 2 — Backend Setup (FastAPI)
+## 🌟 Overview
 
-```bash
-cd backend
+**NL-Data-Analyst** is an AI-powered data analytics platform that allows users to interact with datasets using natural language.
 
-# Virtual environment banao
-python -m venv venv
+Instead of writing SQL queries or complex Python code, users can simply ask questions like:
 
-# Activate karo
-# Windows:
-venv\Scripts\activate
-# Mac/Linux:
-source venv/bin/activate
+- 📊 "Show sales trends for the last 6 months"
+- 📈 "Plot revenue growth by region"
+- 🔍 "Find anomalies in customer transactions"
+- 🤖 "Generate insights from this dataset"
 
-# Dependencies install karo
-pip install -r requirements.txt
-
-# .env file banao
-copy .env.example .env       # Windows
-# cp .env.example .env       # Mac/Linux
-```
-
-Ab `.env` file kholo aur apni **Anthropic API Key** daalo:
-```
-ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxx
-```
-
-API key yahan se milegi: https://console.anthropic.com
-
-Backend run karo:
-```bash
-uvicorn main:app --reload
-```
-
-✅ Backend chal raha hai: http://localhost:8000
-
----
-
-### Step 3 — Frontend Setup (React)
-
-New terminal kholo:
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
-✅ Frontend chal raha hai: http://localhost:3000
-
----
-
-## 📁 Project Structure
-
-```
-nl-data-analyst/
-├── backend/
-│   ├── main.py              # FastAPI app — API routes
-│   ├── requirements.txt     # Python dependencies
-│   ├── .env.example         # API key template
-│   └── .env                 # Tumhari actual key (git mein nahi jayegi)
-├── frontend/
-│   ├── public/
-│   │   └── index.html
-│   ├── src/
-│   │   ├── App.js           # Main React component
-│   │   ├── App.css          # Dark theme styles
-│   │   ├── index.js         # Entry point
-│   │   └── index.css        # Global styles
-│   └── package.json
-├── .gitignore
-└── README.md
-```
+The system automatically processes data, performs analysis, generates visualizations, and provides meaningful insights.
 
 ---
 
 ## ✨ Features
 
-- 🗣️ Plain English → SQL query generation
-- 📊 Auto bar, line, doughnut charts
-- 📋 Data table with results
-- 💡 AI-powered insights
-- 4 built-in datasets: Sales, Employees, Products, Orders
-- Dark theme UI
+<div align="center">
+
+| Feature | Description |
+|----------|------------|
+| 🤖 AI Query Engine | Ask questions in plain English |
+| 📊 Data Visualization | Auto-generated charts & graphs |
+| 🧹 Data Cleaning | Handles missing values and preprocessing |
+| 📈 Statistical Analysis | Advanced analytics and reporting |
+| 🔍 Insight Generation | Automatic business insights |
+| ⚡ Fast Processing | Optimized for large datasets |
+| 📁 CSV Support | Upload and analyze datasets |
+| 🎯 User Friendly | No coding required |
+
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## 🏗️ System Architecture
 
-| Layer     | Technology         |
-|-----------|--------------------|
-| Frontend  | React 18, Chart.js |
-| Backend   | FastAPI (Python)   |
-| AI        | Claude (Anthropic) |
-| Styling   | Custom CSS         |
-
----
-
-## 🔧 API Endpoints
-
-| Method | Endpoint    | Description              |
-|--------|-------------|--------------------------|
-| GET    | /           | Health check             |
-| GET    | /datasets   | Available datasets list  |
-| POST   | /analyze    | Analyze natural language question |
-
-**POST /analyze body:**
-```json
-{
-  "question": "Top 5 products by revenue",
-  "dataset": "sales"
-}
+```text
+          ┌─────────────────────┐
+          │      User Query     │
+          └──────────┬──────────┘
+                     │
+                     ▼
+          ┌─────────────────────┐
+          │ Natural Language AI │
+          └──────────┬──────────┘
+                     │
+                     ▼
+          ┌─────────────────────┐
+          │ Data Processing     │
+          └──────────┬──────────┘
+                     │
+          ┌──────────┼──────────┐
+          ▼          ▼          ▼
+    Analytics   Visualization  Insights
+          │          │          │
+          └──────────┼──────────┘
+                     ▼
+             Final Results
 ```
 
 ---
 
-## ⚠️ Common Issues
+## 🛠️ Tech Stack
 
-**Backend start nahi ho raha?**
-- Check karo `.env` mein API key sahi hai
-- `venv` activate hai?
+### Backend
 
-**Frontend API call fail ho rahi?**
-- Backend `localhost:8000` pe chal raha hai?
-- CORS error? Backend mein `allow_origins` check karo
+```yaml
+Python
+Pandas
+NumPy
+Scikit-Learn
+Matplotlib
+Seaborn
+FastAPI
+```
+
+### AI & ML
+
+```yaml
+Machine Learning
+Natural Language Processing
+Predictive Analytics
+Statistical Analysis
+```
+
+### Frontend
+
+```yaml
+Streamlit
+HTML5
+CSS3
+JavaScript
+```
 
 ---
 
-Made with ❤️ using Claude AI
+## 📂 Project Structure
+
+```bash
+NL-Data-Analyst/
+│
+├── data/
+├── models/
+├── notebooks/
+├── visualizations/
+├── reports/
+├── app.py
+├── requirements.txt
+├── README.md
+└── assets/
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/mawiya-47/NL-Data-Analyst.git
+```
+
+### Move into Project
+
+```bash
+cd NL-Data-Analyst
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+python app.py
+```
+
+---
+
+## 📊 Example Workflow
+
+```text
+Upload Dataset
+       │
+       ▼
+Ask Question
+       │
+       ▼
+AI Understands Intent
+       │
+       ▼
+Analysis Performed
+       │
+       ▼
+Charts Generated
+       │
+       ▼
+Insights Returned
+```
+
+---
+
+## 🎯 Use Cases
+
+- Business Intelligence
+- Sales Analytics
+- Customer Segmentation
+- Predictive Modeling
+- Data Visualization
+- Research Analysis
+- Financial Analytics
+- Educational Projects
+
+---
+
+## 📈 Future Enhancements
+
+- [ ] Multi-file Dataset Support
+- [ ] AI Dashboard Generation
+- [ ] Voice-based Queries
+- [ ] Real-time Analytics
+- [ ] Deep Learning Integration
+- [ ] Advanced Forecasting
+- [ ] Automated Reporting
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+```bash
+Fork → Clone → Develop → Commit → Push → Pull Request
+```
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+<div align="center">
+
+### 🚀 Built with AI, Data Science & Innovation
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:7F5AF0&height=120&section=footer"/>
+
+</div>
